@@ -1,7 +1,7 @@
 ##
 # Base image pinned by version and manifest digest (Docker Hub, alpine:3.24.4, pushed 2026-11-08).
 # Non-root evaluation: xf.sh installs to /usr/bin, /usr/local/share/v2ray and /etc/v2ray and runs v2ray from those system paths, so a non-root user would require changing the default install paths (V2RAY_* overrides) and runtime permissions. Root is therefore retained as a design choice, not changed here.
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 # The v2ray release installed at build time. Keep in sync with the
 # default V2RAY_VERSION in xf.sh (and its pinned SHA512 values).
